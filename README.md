@@ -123,6 +123,7 @@
 - 🌐 **[Dehashed](https://dehashed.com/)** - Breach-search engine that lets investigators query leaked databases to map compromised emails, usernames, and passwords; paid but affordable.
 - 🕵️ **[LeakCheck.io](https://leakcheck.io/)** - Credential-exposure scanner that alerts when a target's email or phone appears in fresh or historic data leaks.
 - 🔎 **[Have I Been Pwned](https://haveibeenpwned.com/)** - Archives information revealed in data breaches and allows searching across the database to see if credentials have been compromised; useful for cross-referencing known phone numbers or emails.
+- 🕵️ **[Dark Radar](https://investigation.darkradar.com/investigate)** - Infostealer leak search: checks whether an email, username or domain appears in stealer logs, with a free API.
 
 ---
 
