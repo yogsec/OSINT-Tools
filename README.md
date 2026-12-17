@@ -55,6 +55,22 @@
 ---
 
 
+## Top 10 Tools of 2027
+
+- 🌐 [**Maltego**](https://www.maltego.com/) - OSINT investigation platform for visualizing relationships between domains, IP addresses, organizations, people, and other publicly available intelligence.
+- 🔎 [**SpiderFoot**](https://github.com/smicallef/spiderfoot) - Automated OSINT reconnaissance tool for collecting intelligence on domains, IP addresses, email addresses, and network infrastructure.
+- 🕵️ [**theHarvester**](https://github.com/laramies/theHarvester) - Reconnaissance tool for gathering publicly available email addresses, subdomains, hostnames, employee names, and IP addresses.
+- 🌐 [**Shodan**](https://www.shodan.io/) - Search engine for discovering internet-connected devices, exposed services, server banners, and network infrastructure.
+- 🔍 [**Censys**](https://censys.com/) - Internet intelligence platform for discovering hosts, services, certificates, and publicly exposed infrastructure.
+- 🧭 [**Recon-ng**](https://github.com/lanmaster53/recon-ng) - Modular web reconnaissance framework for collecting and organizing OSINT during security assessments.
+- 📡 [**FOFA**](https://fofa.info/) - Cyberspace search engine for identifying internet-facing assets, technologies, services, and exposed devices.
+- 🌐 [**Have I Been Ransomed?**](https://haveibeenransom.com) - Ransomware exposure monitoring platform that helps users check whether their organization or data has been exposed in ransomware incidents.
+- 🧑‍💻 [**Sherlock**](https://github.com/sherlock-project/sherlock) - Username investigation tool for finding publicly accessible profiles associated with a username across multiple websites.
+- 🌐 [**Breach House**](https://breach.house) - Data breach intelligence platform for discovering, monitoring, and investigating exposed data and security breaches.
+
+---
+
+
 ## Username Investigation
 
 - 🔎 **[1Lookup](https://www.1lookup.io/tools/reverse-phone-lookup)** - Free reverse phone and reverse email lookups, plus a number's carrier, line type and HLR status.
@@ -442,7 +458,7 @@
 
 ## Domain Name
 
-- 🌐 [**PendingDelete.net**](https://pendingdelete.net/?utm_source=chatgpt.com) - Domain research platform for tracking pending-delete and expiring domains. Helps users find domains approaching deletion, check domain status, explore WHOIS information, and identify potential domain acquisition opportunities. Useful for domain research, OSINT investigations, and cybersecurity reconnaissance.
+- 🌐 [**PendingDelete.net**](https://pendingdelete.net/) - Domain research platform for tracking pending-delete and expiring domains. Helps users find domains approaching deletion, check domain status, explore WHOIS information, and identify potential domain acquisition opportunities. Useful for domain research, OSINT investigations, and cybersecurity reconnaissance.
 - 🕵️ **[Domainia](https://pypi.org/project/domainia/)** - Automated OSINT scanner that enumerates subdomains, all DNS records, IP addresses, related domains/subdomains, certificate details, site info, HTTP status, name servers, and domain WHOIS for a single domain or a list, using both passive and active reconnaissance techniques. Outputs structured CSV or JSON for downstream analysis.
 - 🔎 **[recon-tool](https://pypi.org/project/recon-tool/)** - Passive domain intelligence CLI and MCP server that queries DNS records, Microsoft/Google identity endpoints, and certificate transparency logs to build a picture of an organization's technology stack—no credentials, no API keys, no active scanning. Identifies email providers (Microsoft 365, Google Workspace, Proofpoint), identity providers (Okta), cloud/CDN (Cloudflare, AWS Route 53), and high-signal related domains. Also runs as an MCP server for AI agents.
 - 🌐 **[Sublist3r](https://manpages.debian.org/unstable/sublist3r/sublist3r.1.en.html)** - Classic Python subdomain enumeration tool that aggregates results from search engines (Google, Yahoo, Bing, Baidu, Ask) and passive sources (Netcraft, Virustotal, ThreatCrowd, DNSdumpster, ReverseDNS). Includes the Subbrute bruteforce module for wordlist-based discovery. Supports port scanning of found subdomains and output to text file.
@@ -807,6 +823,8 @@
 
 ## Threat Intelligence
 
+- 🌐 **[Have I Been Ransomed?](https://haveibeenransom.com/)** - Ransomware intelligence platform for identifying organizations and data exposed in ransomware incidents, supporting breach research and threat intelligence investigations.
+- 🩸 **[Breach House](https://breach.house/)** - Data breach intelligence platform for discovering and investigating exposed information and data breach incidents, supporting OSINT research and breach investigations.
 - 🌐 **[MISP (Malware Information Sharing Platform)](https://www.misp-project.org/)** - The de facto open-source threat intelligence platform for collecting, storing, distributing, and sharing Indicators of Compromise (IOCs) and threat intelligence. Features automatic correlation of attributes, a taxonomies and galaxies system for classifying threat actors and malware families, and support for sharing groups and feeds (CIRCL, AlienVault OTX, abuse.ch, and dozens more). Widely deployed by CERTs, ISACs, and SOCs. Free and self-hosted, with commercial support available.
 - 🕵️ **[OpenCTI](https://www.opencti.io/)** - Open-source cyber threat intelligence platform built on STIX 2.1, designed as a knowledge graph of threat actors, campaigns, malware, infrastructure, and observables. Integrates with MISP, MITRE ATT&CK, AlienVault OTX, VirusTotal, and Shodan for automated enrichment. Strong for link analysis and for mapping an intrusion's TTPs to known actor profiles. Free and self-hosted.
 - 🎯 **[MITRE ATT&CK](https://attack.mitre.org/)** - The canonical knowledge base of adversary tactics, techniques, and procedures (TTPs), organized into Enterprise, Mobile, and ICS matrices. Use it to classify observed behaviors, compare actor profiles, and identify detection gaps. The Navigator tool visualizes coverage. Free and open, maintained by MITRE.
