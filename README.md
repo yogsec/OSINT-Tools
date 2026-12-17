@@ -60,6 +60,7 @@
 - 🔎 **[1Lookup](https://www.1lookup.io/tools/reverse-phone-lookup)** - Free reverse phone and reverse email lookups, plus a number's carrier, line type and HLR status.
 - 🕵️ **[Maigret](https://github.com/soxoj/maigret)** - Builds a detailed dossier on a person by username from 3000+ sites, extracting profile details and relations. Supports recursive search, tag filtering, and censorship detection. Installable via `pip install maigret`.
 - 🔎 **[Sherlock](https://github.com/sherlock-project/sherlock)** - The original and widely-used username hunting tool, supporting hundreds of social networks and websites. Batch search, Tor/proxy support, and CSV/XLSX/JSON export. Installable via `pipx install sherlock-project`.
+- 🌐 **[MyOSINT](https://www.myosintapp.com/username-checker.html)** - Browser-based username checker with a free guest scan. Open each candidate profile to verify the public handle and profile details at the original source.
 - 🌐 **[WhatsMyName](https://whatsmyname.app/)** - Community-maintained dataset and web app covering 700+ websites for username lookup. Free web version requires no installation and is the data source for many OSINT tools.
 - 🕵️ **[Blackbird](https://github.com/p1ngul1n0/blackbird)** - Username and email search tool based on the WhatsMyName database, supporting 600+ websites with AI-powered profiling and PDF/CSV/JSON export. Category filtering available.
 - 🔎 **[Snoop](https://github.com/snooppr/snoop)** - Username search across 5400+ sites with its own web database and IP/geo plugins.
