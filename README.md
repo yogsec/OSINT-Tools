@@ -734,6 +734,7 @@
 - 📊 **[Onclusive](https://onclusive.com/)** - Integrated media database spanning 3M+ online sources, 70K+ print outlets, 6K+ broadcast channels, and 25+ social platforms. Provides media monitoring, analysis, and PR/comms tools with a focus on proving earned media value to executive stakeholders. Trusted by 13,000+ brands.
 - 📊 **[Meltwater](https://www.meltwater.com/en/capabilities/media-intelligence)** - Enterprise media intelligence platform unifying earned media, social listening, and AI visibility tracking in one dashboard. Ingests 1.3+ billion documents daily across 240+ languages, with real-time alerts, spike detection, AI-generated summaries, and executive-ready reporting. Includes a "Mira Companion" AI embedded directly into search and dashboard workflows. Positioned for PR and communications teams rather than pure OSINT investigations.
 - 📋 **[Alexandria](https://github.com/hephaistos-io/alexandria)** - Open-source OSINT data pipeline for ingesting, processing, and analyzing open-source intelligence. Features a generic RSS scraper for news sources, conflict data ingestion from OSINT sources (Bellingcat, Texty, UCDP), and a searchable signal archive with entity extraction and Wikidata linking. Active development, Python-based, with a React frontend.
+- 📺 **[CSN CyberSecurity News](https://www.youtube.com/@CyberSecurityNewsNetwork/live)** - Free live 24/7 YouTube stream of cybersecurity news and current events: service outages, data breaches, ransomware claims, new CVEs and CISA alerts, in plain language.
 
 ---
 
