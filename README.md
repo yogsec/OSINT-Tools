@@ -764,7 +764,7 @@
 
 - 🔍 **[Blockchair](https://blockchair.com/)** - Multi-chain explorer supporting 48+ blockchains including Bitcoin, Ethereum, Litecoin, and Solana, with SQL-like query capabilities and a privacy-oriented design (Tor-accessible, no tracking). Useful when an investigation crosses chains and you need a single interface for cross-chain address and transaction lookups without switching tools.
 
-- 🔍 **[Blocklattice](https://blocklattice.io/)** - Block explorer for Nano (XNO). Paste an address to see its balance, full send/receive history, representative and receivable funds (sent to the address but not yet pocketed by its owner); known accounts such as exchanges and faucets carry labels.
+- 🔍 **[Nanexplorer](https://nanexplorer.com/nano)** - Block explorer for Nano (XNO). Paste an address to see its balance, full send/receive history, representative and receivable funds (sent to the address but not yet pocketed by its owner).
 
 - 🕵️ **[Arkham Intelligence](https://arkm.com/)** - Free-tier blockchain analytics platform with a massive labeled dataset (3.9 billion attributions) that maps addresses to real-world entities: exchanges, institutions, public figures, and known criminal actors. Visualizer 2.0 renders incoming/outgoing transactions as an interactive graph. The free tier retains all labels, Visualizer, and the block explorer; Tracer 2.0, full transaction history, and custom labels are now Enterprise-only. Still the best free option for answering "who owns this address".
 
