@@ -389,6 +389,7 @@
 - 🌐 **[IntelTechniques Telephone Search Tool](https://inteltechniques.com/tools/Telephone.html)** - Michael Bazzell's curated telephone OSINT tool page, aggregating multiple search entry points and workflows.
 - 🕵️ **[Phone Validator](https://www.phonevalidator.com/)** - A free tool for checking number type (mobile/landline/VoIP) and carrier, mainly covering North American numbers.
 - 🔎 **[800Notes](https://800notes.com/)** - A community-complaint database for phone numbers, useful for checking whether a number has been reported as spam, scam, or telemarketing.
+- 🔎 **[WhoseNo](https://www.whoseno.com/)** - A free reverse phone lookup showing user-submitted spam, scam, and telemarketing reports, with lookup sections for 27 countries. Reports are not verified. No account needed.
 - 🌐 **[Spokeo](https://www.spokeo.com/)** - A people search engine that supports reverse phone lookup, potentially linking to a name, address, and social profiles. Requires paid subscription for complete results.
 - 🕵️ **[ThatsThem](https://thatsthem.com/)** - A free people search tool that supports lookup by phone number, potentially returning a name and address.
 - 🔎 **[WhitePages](https://www.whitepages.com/)** - A directory service with reverse phone lookup capabilities, partially free.
