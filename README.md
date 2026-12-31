@@ -43,7 +43,7 @@
 - 💰 Digital Currency
 - 💳 Financial & Fraud Intelligence
 - 🛒 Marketplace & E-commerce
-- 🔍 Threat Intelligence
+- 🔍 Cyber Threat Intelligence
 - 📡 Malicious File Analysis
 - ⚡ Exploits & Advisories
 - 🕶️ Dark Web
@@ -838,8 +838,9 @@
 ---
 
 
-## Threat Intelligence
+## Cyber Threat Intelligence
 
+- 🔍 [**DarknetSearch**](https://darknetsearch.com) - Dark web exposure intelligence platform for checking company domain matches and identifying exposed accounts and systems, supporting dark web monitoring and cyber threat intelligence investigations.
 - 🌐 **[Have I Been Ransomed?](https://haveibeenransom.com/)** - Ransomware intelligence platform for identifying organizations and data exposed in ransomware incidents, supporting breach research and threat intelligence investigations.
 - 🩸 **[Breach House](https://breach.house/)** - Data breach intelligence platform for discovering and investigating exposed information and data breach incidents, supporting OSINT research and breach investigations.
 - 🌐 **[MISP (Malware Information Sharing Platform)](https://www.misp-project.org/)** - The de facto open-source threat intelligence platform for collecting, storing, distributing, and sharing Indicators of Compromise (IOCs) and threat intelligence. Features automatic correlation of attributes, a taxonomies and galaxies system for classifying threat actors and malware families, and support for sharing groups and feeds (CIRCL, AlienVault OTX, abuse.ch, and dozens more). Widely deployed by CERTs, ISACs, and SOCs. Free and self-hosted, with commercial support available.
