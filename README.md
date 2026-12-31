@@ -25,6 +25,7 @@
 - 📇 Contact Enrichment
 - 🌐 Domain Name
 - 📍 IP & MAC Address
+- 🔗 API Aggregation & Data Integration
 - ☁️ Cloud & Hosting
 - 🛰️ Network & Wi-Fi
 - 🔌 IoT & Device Fingerprinting
@@ -506,6 +507,21 @@
 - 🔎 **[Umbra (MAC Entity Support)](https://pypi.org/project/umbra-osint/)** - Graph-first OSINT platform that includes `mac` as one of its 21 entity types. Ingests the IEEE OUI registry as an owned local data lake, enabling offline MAC vendor lookups without external API calls. Supports confidence scoring and provenance tracking for every finding.
 - 🌐 **[OUI Master Database](https://ringmast4r.github.io/OUI-Master-Database/)** - Community-maintained MAC address manufacturer lookup database combining IEEE, Nmap, Wireshark, and HDM Mac-Tracker data. Available in multiple downloadable formats (JSON, CSV, SQL) with a browser-based lookup interface.
 - 🕵️ **[Technitium MAC Vendor API](https://technitium.com/)** - MAC address vendor lookup API supporting batch queries. Requires registration to obtain an API key.
+
+---
+
+## **API Aggregation & Data Integration**
+
+- 🔗 [**Apify**](https://apify.com/) - Web scraping and data extraction platform offering thousands of ready-to-use APIs (Actors). Supports social media data collection, search engine extraction, automation, and API integrations.
+- ⚡ [**RapidAPI**](https://rapidapi.com/) - API marketplace for discovering, testing, and integrating APIs from thousands of providers through a centralized developer platform.
+- 🔌 [**Pipedream**](https://pipedream.com/) - Integration platform connecting thousands of APIs through prebuilt actions, triggers, and serverless workflows. Supports custom code and MCP integrations.
+- 🔄 [**Nango**](https://nango.dev/) - Open-source integration platform providing unified API connections, authentication management, data synchronization, and thousands of prebuilt API integrations.
+- 🧩 [**Merge**](https://www.merge.dev/) - Unified API platform that connects applications across HRIS, CRM, accounting, ATS, file storage, and ticketing through standardized API endpoints.
+- 🌐 [**Apideck**](https://www.apideck.com/) - Unified API platform providing standardized connections to business applications, including CRM, accounting, HR, and e-commerce services.
+- 🔗 [**Paragon**](https://www.useparagon.com/) - Embedded integration platform that helps developers connect third-party applications using managed authentication, API integrations, and workflow automation.
+- 🔧 [**Prismatic**](https://prismatic.io/) - Embedded integration platform for SaaS companies to build, deploy, and manage customer-facing integrations with third-party applications.
+- 🔀 [**Unified.to**](https://unified.to/) - Unified API platform providing standardized access to multiple third-party applications through a single integration layer.
+- 🤖 [**Composio**](https://composio.dev/) - Integration platform for AI agents offering managed authentication and access to hundreds of external applications and tools through a unified interface.
 
 ---
 
